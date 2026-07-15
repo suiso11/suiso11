@@ -3,12 +3,9 @@
 </div>
 
 
-## `$ git log --graph --all`
 
 [![suiso11's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=suiso11&theme=github-compact&hide_border=true&area=true)](https://github.com/suiso11)
 
-## `$ ls ~/.achievements/`
 
 [![suiso11's GitHub trophies](https://gh-trophy.cdnsoft.net/?username=suiso11&theme=flat&no-frame=true&no-bg=true&margin-w=8&column=6)](https://github.com/ryo-ma/github-profile-trophy)
 
-<p align="center"><sub>静かに開発中。</sub></p>
