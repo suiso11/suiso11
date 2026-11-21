@@ -6,12 +6,8 @@
 
 | リポジトリ | 内容 |
 | --- | --- |
-| [pi-codex-opencode-orchestrator](https://github.com/suiso11/pi-codex-opencode-orchestrator) | Pi 拡張。Codex が計画とファイルスコープ付き並列スケジューリングを担い、OpenCode を限定ワーカーとして実行する。 |
-| [remind](https://github.com/suiso11/remind) | ローカル専用の自律連想記憶 CLI。正本は単一 SQLite、Markdown はそこから生成する投影。依存なし（`node:sqlite`）。 |
-| [llm-wikid](https://github.com/suiso11/llm-wikid) | Obsidian 上で AI が保守する知識ベース。生資料から相互参照付きの wiki をコンパイルし、質問も書き戻して蓄積する。 |
 | [companion_harness](https://github.com/suiso11/companion_harness) | ローカル LLM の会話・ツール実行・参照・引用を durable な状態として管理するハーネス。モデルは交換可能に保つ。 |
-| [subpc_living](https://github.com/suiso11/subpc_living) | 自宅サブ PC の要件定義からセットアップ手順・Phase 管理までを追跡するリポジトリ。 |
-| [2Dcad_sekisan](https://github.com/suiso11/2Dcad_sekisan) | DXF の基礎図面からコンクリート数量を推定する CLI。閉領域の抽出と面積確認までを行う。 |
+| [remind](https://github.com/suiso11/remind) | ローカル専用の自律連想記憶 CLI。正本は単一 SQLite、Markdown はそこから生成する投影。依存なし（`node:sqlite`）。 |
 
 ## OSS
 
