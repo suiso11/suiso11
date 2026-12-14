@@ -1,6 +1,6 @@
 # honojs/node-server #432 — 型付き Blob の Content-Type が落ちるバグ
 
-- PR: https://github.com/honojs/node-server/pull/432 （merged 2026-12-14）
+- PR: https://github.com/honojs/node-server/pull/432 （merged 2026-12-14, `main`）
 - 差分: 3 files, +23 / -1（本体 +2 / -1、テスト +21）
 - マージコミット: `3f42ffa`
 
@@ -46,3 +46,7 @@ new Response(new Blob(['...'], { type: 'image/png' }))
 
 - AI メンテナ（hono-kun）が原因・テスト・公開 API の観点でレビューし、問題なしと判断。
 - @yusukebe が approve（"LGTM!"）してマージ。
+
+## 補足
+
+- v2.1.12（2026-12-14 リリース）に含まれる。
