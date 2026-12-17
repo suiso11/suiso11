@@ -6,6 +6,7 @@
 
 | リポジトリ | 内容 |
 | --- | --- |
+| [build-your-own-ai](https://github.com/suiso11/build-your-own-ai) | LLM / AI の58構成要素（トークナイザー、Transformer、エージェント、RAG、評価、マルチモーダルなど）をゼロから実装したポートフォリオ。 |
 | [companion_harness](https://github.com/suiso11/companion_harness) | ローカル LLM の会話・ツール実行・参照・引用を durable な状態として管理するハーネス。モデルは交換可能に保つ。 |
 | [remind](https://github.com/suiso11/remind) | ローカル専用の自律連想記憶 CLI。正本は単一 SQLite、Markdown はそこから生成する投影。依存なし（`node:sqlite`）。 |
 
