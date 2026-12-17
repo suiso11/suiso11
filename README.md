@@ -19,7 +19,3 @@
 | [oh-my-posh #7992](https://github.com/JanDeDobbeleer/oh-my-posh/pull/7992) | bundled theme（`pure` など）を複製・改造せずに `POSH_STREAMING` で streaming を有効化。merged 2026-11-21。 | [詳細](oss/oh-my-posh-7992.md) |
 | [pixiv/three-vrm #1914](https://github.com/pixiv/three-vrm/pull/1914) | 未登録の expression を unregister すると最後の 1 件が消えるバグを 1 行で修正。merged 2026-12-10。 | [詳細](oss/three-vrm-1914.md) |
 | [honojs/node-server #432](https://github.com/honojs/node-server/pull/432) | 型付き Blob を body にすると Blob の Content-Type が落ちるバグを修正。merged 2026-12-14。 | [詳細](oss/honojs-node-server-432.md) |
-
-[![suiso11's GitHub stats](https://github-readme-stats.vercel.app/api?username=suiso11&show_icons=true&theme=github_dark)](https://github.com/suiso11)
-
-[![suiso11's profile summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=suiso11&theme=github_dark)](https://github.com/suiso11)
