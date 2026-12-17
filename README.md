@@ -1,7 +1,3 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=1600&pause=500&color=2F81F7&center=true&vCenter=true&repeat=true&width=420&lines=mol&v=3" alt="Typing animation: mol" />
-</div>
-
 ## About
 ローカル LLM のハーネス、AI エージェント、記憶・検索・評価を TypeScript / Python で実装しています。
 
