@@ -5,13 +5,15 @@
 
 ## 技術スタック
 
-| 分野 | 技術 |
-| --- | --- |
-| 言語 | TypeScript, Python, Node.js |
-| AI / LLM | PyTorch, Transformer / GPT-2 のスクラッチ実装, LoRA / DPO / RLHF, RAG, MCP, AI エージェント |
-| バックエンド / データ | Hono, SQLite（`node:sqlite` / better-sqlite3）, JSON-RPC, Zod |
-| フロントエンド | Svelte, Vite, three.js, Electron |
-| 開発ツール | pnpm, npm, Vitest, Playwright, Biome, Docker, Hydra, Git |
+[![Skills](https://skillicons.dev/icons?i=ts,python,nodejs,pnpm,npm,svelte,vite,threejs,electron,sqlite,docker,git,githubactions,pytorch,vitest,bash&theme=dark)](https://skillicons.dev)
+
+![Hono](https://img.shields.io/badge/Hono-E36002?style=for-the-badge&logo=hono&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![Biome](https://img.shields.io/badge/Biome-60A5FA?style=for-the-badge&logo=biome&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
+![Hydra](https://img.shields.io/badge/Hydra-89B8CD?style=for-the-badge&logo=hydra&logoColor=white)
+
+AI / LLM: PyTorch, Transformer / GPT-2, LoRA / DPO / RLHF, RAG, MCP, AI エージェント, JSON-RPC
 
 ## Projects
 
