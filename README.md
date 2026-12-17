@@ -19,8 +19,6 @@ AI / LLM をゼロから作るのが好きなエンジニア。ローカル LLM 
 | [companion_harness](https://github.com/suiso11/companion_harness) | ローカル LLM の会話・ツール実行・参照・引用を durable な状態として管理するハーネス。モデルは交換可能に保つ。 |
 | [remind](https://github.com/suiso11/remind) | ローカル専用の自律連想記憶 CLI。正本は単一 SQLite、Markdown はそこから生成する投影。依存なし（`node:sqlite`）。 |
 | [pi-codex-opencode-orchestrator](https://github.com/suiso11/pi-codex-opencode-orchestrator) | Codex をオーケストレーター、OpenCode を並列ワーカーとして使う Pi 拡張。ファイルスコープの競合管理とフェーズ実行を提供。 |
-| [llm-wikid](https://github.com/suiso11/llm-wikid) | AI エージェントが Obsidian 上でソース収集・相互参照・索引を継続的に維持するナレッジベース。 |
-| [2Dcad_sekisan](https://github.com/suiso11/2Dcad_sekisan) | DXF 図面からコンクリート数量を推定する CLI ツール。領域抽出から体積集計までをコマンドで実行。 |
 
 ## OSS
 
