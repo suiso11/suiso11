@@ -8,8 +8,6 @@
 [![Skills](https://skillicons.dev/icons?i=ts,python,threejs,sqlite,docker,git,githubactions,pytorch&theme=dark)](https://skillicons.dev)
 
 ![Hono](https://img.shields.io/badge/Hono-E36002?style=for-the-badge&logo=hono&logoColor=white)
-![Biome](https://img.shields.io/badge/Biome-60A5FA?style=for-the-badge&logo=biome&logoColor=white)
-![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
 
 AI / LLM: PyTorch, Transformer / GPT-2, LoRA / DPO / RLHF, RAG, MCP, AI エージェント, JSON-RPC
 
