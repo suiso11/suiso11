@@ -3,13 +3,7 @@
 </div>
 
 ## About
-
-AI / LLM をゼロから作るのが好きなエンジニア。ローカル LLM のハーネス、AI エージェント、記憶・検索・評価を TypeScript / Python で実装しています。
-
-「モデルは交換可能に、状態と実行はハーネスが所有する」を軸に、ローカルで完結する AI システムを構築しています。
-
-- 関心: LLM ハーネス / AI エージェント / 記憶 / RAG / MCP / ローカル推論 / 評価
-- 得意: TypeScript, Python, Node.js
+ローカル LLM のハーネス、AI エージェント、記憶・検索・評価を TypeScript / Python で実装しています。
 
 ## Projects
 
