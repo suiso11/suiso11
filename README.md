@@ -19,8 +19,8 @@
 | [oh-my-posh #7992](https://github.com/JanDeDobbeleer/oh-my-posh/pull/7992) | bundled theme（`pure` など）を複製・改造せずに `POSH_STREAMING` で streaming を有効化。merged 2026-11-21。 | [詳細](oss/oh-my-posh-7992.md) |
 | [pixiv/three-vrm #1914](https://github.com/pixiv/three-vrm/pull/1914) | 未登録の expression を unregister すると最後の 1 件が消えるバグを 1 行で修正。merged 2026-12-10。 | [詳細](oss/three-vrm-1914.md) |
 | [honojs/node-server #432](https://github.com/honojs/node-server/pull/432) | 型付き Blob を body にすると Blob の Content-Type が落ちるバグを修正。merged 2026-12-14。 | [詳細](oss/honojs-node-server-432.md) |
+| [mdast-util-from-markdown #58](https://github.com/syntax-tree/mdast-util-from-markdown/pull/58) | block quote 内のリスト末尾の空行で終端位置がずれる問題を修正（`micromark` の commit `69916a4b` として取り込み）。2026-12-04。 | [詳細](oss/mdast-util-from-markdown-58.md) |
 | [oh-my-pi #20069](https://github.com/can1357/oh-my-pi/pull/20069) | TTSR ルール保存後に `/omfg` パネルが閉じず残る問題を修正し、保存パスをステータスに表示。merged 2026-11-22。 | [詳細](oss/oh-my-pi-20069.md) |
-| [UniqueOresModPublic #1–#13](https://github.com/motigome-tmod/UniqueOresModPublic/pulls?q=is%3Apr+author%3Asuiso11+is%3Amerged) | tModLoader MOD（C#）にボス、演出、警告線、ビルド修正など 12 PR をマージ。 | [詳細](oss/uniqueores-mod.md) |
 
 [![suiso11's GitHub stats](https://github-readme-stats.vercel.app/api?username=suiso11&show_icons=true&theme=github_dark&count_private=true)](https://github.com/suiso11)
 
