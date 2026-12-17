@@ -3,6 +3,16 @@
 ## About
 ローカル LLM のハーネス、AI エージェント、記憶・検索・評価を TypeScript / Python で実装しています。
 
+## 技術スタック
+
+| 分野 | 技術 |
+| --- | --- |
+| 言語 | TypeScript, Python, Node.js |
+| AI / LLM | PyTorch, Transformer / GPT-2 のスクラッチ実装, LoRA / DPO / RLHF, RAG, MCP, AI エージェント |
+| バックエンド / データ | Hono, SQLite（`node:sqlite` / better-sqlite3）, JSON-RPC, Zod |
+| フロントエンド | Svelte, Vite, three.js, Electron |
+| 開発ツール | pnpm, npm, Vitest, Playwright, Biome, Docker, Hydra, Git |
+
 ## Projects
 
 | リポジトリ | 内容 |
