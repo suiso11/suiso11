@@ -20,6 +20,6 @@
 | [pixiv/three-vrm #1914](https://github.com/pixiv/three-vrm/pull/1914) | 未登録の expression を unregister すると最後の 1 件が消えるバグを 1 行で修正。merged 2026-12-10。 | [詳細](oss/three-vrm-1914.md) |
 | [honojs/node-server #432](https://github.com/honojs/node-server/pull/432) | 型付き Blob を body にすると Blob の Content-Type が落ちるバグを修正。merged 2026-12-14。 | [詳細](oss/honojs-node-server-432.md) |
 
-[![suiso11's GitHub stats](https://github-readme-stats.vercel.app/api?username=suiso11&show_icons=true&theme=github_dark)](https://github.com/suiso11)
+[![suiso11's GitHub stats](https://github-readme-stats.vercel.app/api?username=suiso11&show_icons=true&theme=github_dark&count_private=true)](https://github.com/suiso11)
 
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs?username=suiso11&layout=compact&theme=github_dark&langs_count=8)](https://github.com/suiso11)
+[![Top languages](https://github-readme-stats.vercel.app/api/top-langs?username=suiso11&layout=compact&theme=github_dark&langs_count=8&count_private=true)](https://github.com/suiso11)
